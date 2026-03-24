@@ -1,0 +1,6 @@
+streamlit
+yfinance
+pandas
+plotly
+langchain_openai
+langchain_core
